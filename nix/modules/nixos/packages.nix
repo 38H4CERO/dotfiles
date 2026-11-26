@@ -23,11 +23,11 @@
     hyprpaper
     hyprcursor
     hyprpolkitagent
+    wev
     #hyprshutdown
 
     ghostty
     btop
-    waybar
     pavucontrol
     playerctl
     tmux
@@ -79,7 +79,6 @@
     man-pages
     vscode
     zed-editor
-    jetbrains.idea
     blockbench
     lazygit
     pinta

@@ -10,13 +10,21 @@ hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 
---hl.bind("num_lock", hl.dsp.pass({ window = "initial_class:discord", non_consuming = true }))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
-hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd('grim -g "$(slurp -c 00000000 -b 00000070)" - | wl-copy'))
+hl.bind(
+	mainMod .. " + SHIFT + S",
+	hl.dsp.exec_cmd(
+		'f="$HOME/Images/Screenshots/$(date +%F_%H-%M-%S).png"; grim -g "$(slurp -c 00000000 -b 00000070)" "$f" && { oxipng --strip safe -q "$f"; wl-copy < "$f"; }'
+	)
+)
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("bash ~/.config/scripts/prism.sh"))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("drawy"))
 hl.bind(mainMod .. " + C", hl.dsp.window.close())
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("loginctl lock-session"))
+
+-- Discord
+hl.bind("Num_lock", hl.dsp.global("discord:discord-toggle-mute"), { non_consuming = true, ignore_mods = true })
+hl.bind("KP_Divide", hl.dsp.global("discord:discord-toggle-go-live-streaming"), { ignore_mods = true })
 
 -- Full screen no maximize
 hl.bind(mainMod .. " + F", function()

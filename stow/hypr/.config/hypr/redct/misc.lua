@@ -1,5 +1,6 @@
 -- ENV VARIABLES --
-hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Ice-Right")
+hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Classic")
+hl.env("XCURSOR_THEME", "Bibata-Modern-Classic") -- XWayland apps (GLFW/Minecraft) need it for non-arrow cursors
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
 
